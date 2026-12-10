@@ -14,4 +14,9 @@ sup :
 
 https://tmbwg.github.io/turbmodels/flatplate_val.html
 
+conseils MB
+
+https://www.nasa.gov/nasa-turbulence-modeling-resource/
+
+https://www.grc.nasa.gov/WWW/wind/valid/archive.html
 
