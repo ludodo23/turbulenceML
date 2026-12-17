@@ -1,0 +1,13 @@
+data/raw/
+data/processed/
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.hdf5
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
